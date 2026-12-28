@@ -40,8 +40,8 @@ Cloudflare Workers (Cron Trigger)
 
 ### 前提
 
-- Node.js 20+
-- pnpm 10.34.4（Corepack 等で有効化）
+- Node.js 26
+- pnpm 12.31.0（Corepack 等で有効化）
 - Cloudflare アカウント
 - LINE Messaging API チャンネル（ブロードキャスト権限）
 
