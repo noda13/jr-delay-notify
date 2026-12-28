@@ -2,7 +2,7 @@
 	"name": "jr-delay-notify",
 	"version": "0.0.0",
 	"private": true,
-	"packageManager": "pnpm@10.34.4",
+	"packageManager": "pnpm@12.31.0",
 	"scripts": {
 		"deploy": "wrangler deploy",
 		"dev": "wrangler dev",
@@ -13,10 +13,10 @@
 		"check": "pnpm run typecheck && pnpm run test:run && pnpm exec wrangler deploy --dry-run"
 	},
 	"devDependencies": {
-		"@cloudflare/vitest-plugin": "^1.6.0",
-		"@cloudflare/workers-types": "^4.20260617.1",
-		"typescript": "^5.5.2",
-		"vitest": "^4.1.12",
-		"wrangler": "^4.158.0"
+		"@cloudflare/vitest-plugin": "^1.13.2",
+		"@cloudflare/workers-types": "^5.20261223.1",
+		"typescript": "^7.1.2",
+		"vitest": "^5.1.2",
+		"wrangler": "^4.177.0"
 	}
 }
